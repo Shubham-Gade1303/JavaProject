@@ -1,0 +1,65 @@
+Numerical Ability
+Verbal Ability
+Reasoning Ability
+Advanced Quantitative and Reasoning Ability
+Advanced Coding
+
+
+Complete syllabus to prepare
+A. Numerical Ability
+    Topic	                          Priority
+Percentage      	                    High
+Profit and Loss                 	    High
+Time and Work	                        High
+Time, Speed and Distance	            High
+Ratio and Proportion	                High
+Average	                                High
+Number System	                        High
+Simple and Compound Interest	        Medium
+Probability                         	Medium
+Permutation and Combination         	Medium
+Mixtures and Allegations	            Medium
+Data Interpretation                 	High
+
+
+
+
+B. Reasoning Ability
+1. Number Series
+2. Coding and Decoding
+3. Blood Relations
+4. Direction Sense
+5. Seating Arrangements
+6. Syllogisms
+7. Statement and Conclusion
+8. Odd One Out
+9. Figure Series
+10. Missing Numbers
+11. Mathematical Operations
+12. Logical Puzzles
+C. Verbal Ability
+1. Reading Comprehension
+2. Sentence Completion
+3. Grammar
+4. Error Detection
+5. Synonyms and Antonyms
+6. Sentence Arrangement
+7. Vocabulary
+8. Passage Understanding
+
+
+D. Advanced Coding – Java
+Important for Digital and Prime
+
+Topic	Problems to practise
+Arrays	Two Sum, Maximum Subarray
+Strings	Palindrome, Anagrams
+HashMap	Frequency Counting
+Sorting	Custom Sorting
+Searching	Binary Search
+Mathematics	Prime, GCD, LCM
+Recursion	Fibonacci, Factorial
+Sliding Window	Maximum Sum Subarray
+Two Pointers	Pair Sum
+Dynamic Programming	Climbing Stairs, Coin Change
+Greedy	Activity Selection

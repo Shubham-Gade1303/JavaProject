@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "ApplyDiscoutOnNOrders",
+            "request": "launch",
+            "mainClass": "Nov2026.DSA.ApplyDiscoutOnNOrders",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
             "name": "StoneRemovalGame",
             "request": "launch",
             "mainClass": "Nov2026.DSA.StoneRemovalGame",
