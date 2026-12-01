@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "UglyNumber",
+            "request": "launch",
+            "mainClass": "Nov2026.DSA.UglyNumber",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
+            "name": "LongestSubString",
+            "request": "launch",
+            "mainClass": "Nov2026.DSA.LongestSubString",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
             "name": "ApplyDiscoutOnNOrders",
             "request": "launch",
             "mainClass": "Nov2026.DSA.ApplyDiscoutOnNOrders",
