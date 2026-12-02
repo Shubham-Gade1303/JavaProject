@@ -12,7 +12,7 @@ public class StoneRemovalGame {
             remove--;
             count++;
         }
-        return count % 2 ==1;
+        return count  % 2 ==1;
     }
     public static void main(String[] args) {
 
