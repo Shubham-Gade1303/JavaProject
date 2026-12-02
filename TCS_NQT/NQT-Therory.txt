@@ -9,7 +9,7 @@ Complete syllabus to prepare
 A. Numerical Ability
     Topic	                          Priority
 Percentage      	                    High
-Profit and Loss                 	    High
+Profit and Loss                 	    High//
 Time and Work	                        High
 Time, Speed and Distance	            High
 Ratio and Proportion	                High
@@ -34,7 +34,7 @@ B. Reasoning Ability
 7. Statement and Conclusion
 8. Odd One Out
 9. Figure Series
-10. Missing Numbers
+10. Missing Numbers 
 11. Mathematical Operations
 12. Logical Puzzles
 C. Verbal Ability
