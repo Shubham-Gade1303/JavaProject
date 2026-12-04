@@ -6,6 +6,34 @@
     "configurations": [
         {
             "type": "java",
+            "name": "SindDuplicate",
+            "request": "launch",
+            "mainClass": "Dec2026.SindDuplicate",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
+            "name": "VowelConsoCount",
+            "request": "launch",
+            "mainClass": "Dec2026.VowelConsoCount",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
+            "name": "CheckPalindrome",
+            "request": "launch",
+            "mainClass": "Dec2026.CheckPalindrome",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
+            "name": "RevrseString",
+            "request": "launch",
+            "mainClass": "Dec2026.RevrseString",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
             "name": "UglyNumber",
             "request": "launch",
             "mainClass": "Nov2026.DSA.UglyNumber",
