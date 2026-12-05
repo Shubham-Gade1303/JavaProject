@@ -1,4 +1,4 @@
-package Dec2026;
+package Dec2026.BasicCoding;
 
 public class RevrseString {
     public static void main(String[] args) {
