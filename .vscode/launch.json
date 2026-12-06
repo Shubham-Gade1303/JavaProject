@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "PalindromeNumber",
+            "request": "launch",
+            "mainClass": "Dec2026.BasicCoding.PalindromeNumber",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
+            "name": "primeNumber",
+            "request": "launch",
+            "mainClass": "Dec2026.BasicCoding.primeNumber",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
             "name": "ResultStringAfterAdjecunt",
             "request": "launch",
             "mainClass": "Dec2026.DSA.ResultStringAfterAdjecunt",
