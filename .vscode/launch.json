@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "primeNumber",
+            "request": "launch",
+            "mainClass": "Dec2026.TCSCoding.primeNumber",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
+            "name": "AmstrongNumber",
+            "request": "launch",
+            "mainClass": "Dec2026.TCSCoding.AmstrongNumber",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
             "name": "PalindromeNumber",
             "request": "launch",
             "mainClass": "Dec2026.BasicCoding.PalindromeNumber",
