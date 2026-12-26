@@ -1,9 +1,9 @@
 // BankTransaction.java
-class BankAccount {
+class TransactionAccount {
     private int balance;
 
     // Constructor
-    public BankAccount(int initialBalance) {
+    public TransactionAccount(int initialBalance) {
         this.balance = initialBalance;
     }
 
@@ -57,7 +57,7 @@ class BankAccount {
 // Main class
 public class Banktransaction {
     public static void main(String[] args) {
-        BankAccount account = new BankAccount(5000); // starting balance
+        TransactionAccount account = new TransactionAccount(5000); // starting balance
 
         // Thread 1: Depositor
         Thread depositor = new Thread(() -> {

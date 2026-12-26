@@ -2,9 +2,14 @@ package Dec2026.BasicCoding;
 
 public class SindDuplicate {
     public static void main(String[] args) {
-        String s = "programming";
+        printDuplicates("programming");
+    }
 
+    static void printDuplicates(String s) {
         for(int i=0;i<s.length();i++){
+            if (s.indexOf(s.charAt(i)) != i) {
+                continue;
+            }
             int count =1;
 
             for(int j=i+1;j<s.length();j++){

@@ -1,7 +1,7 @@
 import java.util.*;
-class Cube{
+class CubeCalculator{
     int no;
-    Cube(int no){
+    CubeCalculator(int no){
         this.no=no;
     }
     int getCube(){
@@ -13,9 +13,9 @@ public class CubeApp{
     public static void main(String args[]){
 
         Scanner sc = new Scanner(System.in);
-        int no = sc.nextInt(no);
+        int no = sc.nextInt();
 
-        Cube c1 = new Cube();
+        CubeCalculator c1 = new CubeCalculator(no);
         int result = c1.getCube();
         System.out.println("result: "+ result);
     }

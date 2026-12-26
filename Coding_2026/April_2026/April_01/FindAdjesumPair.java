@@ -10,6 +10,10 @@ public class FindAdjesumPair{
 
         System.out.print("Enter size: ");
         int size = sc.nextInt();
+        if (size < 0) {
+            System.out.println("Size must be nonnegative.");
+            return;
+        }
         int[] arr = new int[size];
 
         System.out.print("Enter Array: ");
@@ -17,8 +21,8 @@ public class FindAdjesumPair{
             arr[i] = sc.nextInt();
         }
 
-        for(int i=0;i<arr.length;i++){
-            int sum = arr[i] + arr[i+1];
+        for (int i = 0; i + 1 < arr.length; i++) {
+            long sum = (long) arr[i] + arr[i + 1];
             System.out.println(arr[i] +" + "+arr[i+1] + " = " + sum );
         }
     }

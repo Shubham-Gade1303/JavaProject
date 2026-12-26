@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class ClimbStairs {
     public int climb(int n){
-        if(n <-2){
+        if(n <= 2){
             return n;
         }
 
@@ -25,7 +25,7 @@ public class ClimbStairs {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Staris: ");
+        System.out.print("Stairs: ");
         int n = sc.nextInt();
 
         ClimbStairs obj = new ClimbStairs();

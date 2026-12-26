@@ -1,15 +1,15 @@
 // Q8: Student, Result
-class Student {
+class ExamStudent {
     String name;
     int marks;
 
-    Student(String name, int marks) {
+    ExamStudent(String name, int marks) {
         this.name = name;
         this.marks = marks;
     }
 }
 
-class Result extends Student {
+class Result extends ExamStudent {
     Result(String name, int marks) {
         super(name, marks);
     }

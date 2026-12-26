@@ -1,4 +1,4 @@
-class BankAccount{
+class UnsynchronizedAccount{
     int balanace =0;
 
 
@@ -10,9 +10,9 @@ class BankAccount{
     }
 }
 class depositeThread extends Thread{
-    BankAccount account;
+    UnsynchronizedAccount account;
 
-    public depositeThread(BankAccount account) {
+    public depositeThread(UnsynchronizedAccount account) {
         this.account=account;
     }
 
@@ -27,7 +27,7 @@ class depositeThread extends Thread{
 public class RaceCondition{
     public static void main(String args[]){
 
-        BankAccount account = new BankAccount();
+        UnsynchronizedAccount account = new UnsynchronizedAccount();
 
         depositeThread d1 = new depositeThread(account);
         depositeThread d2 = new depositeThread(account);

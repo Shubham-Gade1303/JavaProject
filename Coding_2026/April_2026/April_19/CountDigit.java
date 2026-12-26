@@ -8,9 +8,11 @@ public class CountDigit{
         System.out.print("Enter number: ");
         int n  =sc.nextInt();
 
-        int count =1;
-        for(int i=0;i<n;i++){
-            
-        }
+        int count = 0;
+        do {
+            count++;
+            n /= 10;
+        } while (n != 0);
+        System.out.println(count);
     }
 }

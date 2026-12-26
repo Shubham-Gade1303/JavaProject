@@ -37,9 +37,9 @@ class Account {
     }
 }
 
-class WithdrawThread extends Thread {
+class WaitingWithdrawalThread extends Thread {
     Account account;
-    WithdrawThread(Account account) {
+    WaitingWithdrawalThread(Account account) {
         this.account = account;
     }
     public void run() {
@@ -47,9 +47,9 @@ class WithdrawThread extends Thread {
     }
 }
 
-class DepositThread extends Thread {
+class NotifyingDepositThread extends Thread {
     Account account;
-    DepositThread(Account account) {
+    NotifyingDepositThread(Account account) {
         this.account = account;
     }
     public void run() {
@@ -61,8 +61,8 @@ public class BankWaitNotifyExample {
     public static void main(String[] args) {
         Account account = new Account();
 
-        WithdrawThread t1 = new WithdrawThread(account);
-        DepositThread t2 = new DepositThread(account);
+        WaitingWithdrawalThread t1 = new WaitingWithdrawalThread(account);
+        NotifyingDepositThread t2 = new NotifyingDepositThread(account);
 
         t1.setName("WithdrawThread");
         t2.setName("DepositThread");
