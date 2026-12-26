@@ -8,7 +8,7 @@ class Shape {
     }
 }
 
-class Rectangle extends Shape {
+class RectangleShape extends Shape {
     int getArea() {
         return dim1 * dim2;
     }
@@ -28,7 +28,7 @@ class Square extends Shape {
 
 public class MainQ6 {
     public static void main(String[] args) {
-        Rectangle r = new Rectangle();
+        RectangleShape r = new RectangleShape();
         r.setDimensions(10, 5);
         System.out.println("Rectangle Area: " + r.getArea());
 

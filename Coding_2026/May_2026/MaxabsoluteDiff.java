@@ -2,10 +2,14 @@ package Coding_2026.May_2026;
 import java.util.*;
 public class MaxabsoluteDiff{
     public static void main(String[] args){
-    Scanner sc = new Scanner(System.in);
-    System.out.print("Enter size: ");
-    int n = sc.nextInt();
-    ArrayList<Integer> list = new ArrayList<>();
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter size: ");
+        int n = sc.nextInt();
+        if (n <= 0) {
+            System.out.println("Size must be positive.");
+            return;
+        }
+        ArrayList<Integer> list = new ArrayList<>();
         System.out.print("Enter Element: ");
         for(int i=0;i<n;i++){
             list.add(sc.nextInt());
@@ -23,8 +27,8 @@ public class MaxabsoluteDiff{
 
         }
 
-        int diff = Math.abs(max-min);
-        System.out.println("Diff of mac : "+ min + " and " + max);
+        long diff = (long) max - min;
+        System.out.println("Max difference between " + min + " and " + max);
         System.out.println("diff: "+ diff);
     }
 }

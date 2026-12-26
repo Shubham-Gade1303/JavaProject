@@ -12,5 +12,5 @@ public class Cube{
     public static int getCube(int m){
         int cube = m*m*m;
         return cube;
-    }cla
+    }
 }

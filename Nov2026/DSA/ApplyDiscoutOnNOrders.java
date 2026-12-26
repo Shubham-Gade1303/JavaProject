@@ -27,7 +27,7 @@ public double getBill(int[] product, int[] amount){
         total += priceMap.get(product[i]) * amount[i];
     }
     if(count % n ==0){
-        total -= total * discount /100/0;
+        total -= total * discount / 100.0;
     }
     return total;
 }

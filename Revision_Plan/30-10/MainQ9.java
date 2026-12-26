@@ -1,15 +1,15 @@
 // Q9: Constructor chaining
-class Person {
+class EmployeeDetails {
     String name;
     int age;
 
-    Person(String name, int age) {
+    EmployeeDetails(String name, int age) {
         this.name = name;
         this.age = age;
     }
 }
 
-class Employee extends Person {
+class Employee extends EmployeeDetails {
     double salary;
 
     Employee(String name, int age, double salary) {

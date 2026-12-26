@@ -3,19 +3,22 @@ package Dec2026.BasicCoding;
 import java.util.Scanner;
 
 public class primeNumber {
-    public static void main(String[] args){
-
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int num = sc.nextInt();
-        Boolean isPrime = num >1;
+        System.out.println(isPrime(num) ? "prime" : "Not prime");
+        sc.close();
+    }
 
-        for(int i=2;i*i<=num;i++){
-            if(num %2==0){
-                isPrime= false;
-                break;
-
+    static boolean isPrime(int num) {
+        if (num < 2) {
+            return false;
+        }
+        for (int i = 2; i <= num / i; i++) {
+            if (num % i == 0) {
+                return false;
             }
         }
-        System.out.print(isPrime ? "prime " : "Not prime");
+        return true;
     }
 }

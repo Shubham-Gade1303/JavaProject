@@ -1,5 +1,8 @@
 package March_2026.pre24;
-import java.util.*;
+import java.util.Arrays;
+import java.util.List;
+import java.util.Optional;
+import java.util.Scanner;
 class ticket{
     private int Id;
     private String Name;

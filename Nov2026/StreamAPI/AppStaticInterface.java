@@ -1,6 +1,6 @@
 package Nov2026.StreamAPI;
 
-interface  App{
+interface StaticAddition{
 
     static int add(int a, int b){
         return a+b;
@@ -8,6 +8,6 @@ interface  App{
 }
 public class AppStaticInterface {
     public static void main(String[] args) {
-        System.out.println(App.add(10, 10));
+        System.out.println(StaticAddition.add(10, 10));
     }
 }

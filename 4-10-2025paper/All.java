@@ -27,14 +27,12 @@ class b extends a{
     }
 }
 
-class shape extends shape{
+class Circle extends shape{
     void draw(){
         System.out.println("Draw a circle");
     }
 }
 public class All{
     public static void main(String[] args) {
-        
     }
 }
-  
