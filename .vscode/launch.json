@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "TrafficSignal",
+            "request": "launch",
+            "mainClass": "Dec2026.BasicCoding.TrafficSignal",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
             "name": "bulbSwitchII",
             "request": "launch",
             "mainClass": "Dec2026.BasicCoding.bulbSwitchII",
