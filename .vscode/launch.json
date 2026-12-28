@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "MinimumLightstoIlluminateaRoad",
+            "request": "launch",
+            "mainClass": "Dec2026.DSA.MinimumLightstoIlluminateaRoad",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
             "name": "TrafficSignal",
             "request": "launch",
             "mainClass": "Dec2026.BasicCoding.TrafficSignal",
