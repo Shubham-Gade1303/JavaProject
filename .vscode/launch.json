@@ -6,6 +6,34 @@
     "configurations": [
         {
             "type": "java",
+            "name": "FindCenterOfStarGraph",
+            "request": "launch",
+            "mainClass": "Dec2026.BasicCoding.FindCenterOfStarGraph",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
+            "name": "WordPattern",
+            "request": "launch",
+            "mainClass": "Dec2026.BasicCoding.WordPattern",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
+            "name": "ReverseVowelsofaString",
+            "request": "launch",
+            "mainClass": "Dec2026.DSA.ReverseVowelsofaString",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
+            "name": "KthDistinctStringinanArray",
+            "request": "launch",
+            "mainClass": "Dec2026.DSA.KthDistinctStringinanArray",
+            "projectName": "java_practice_2fd590ec"
+        },
+        {
+            "type": "java",
             "name": "MinimumLightstoIlluminateaRoad",
             "request": "launch",
             "mainClass": "Dec2026.DSA.MinimumLightstoIlluminateaRoad",
