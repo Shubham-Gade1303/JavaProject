@@ -3,16 +3,12 @@ package Dec2026.BasicCoding;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Scanner;
-
 public class WordPattern{
-
     public  boolean wordPattern(String pattern, String s){
-
         String[] word = s.split(" ");
         if(pattern.length() != word.length){
             return  false;
         }
-
         Map<String, Character> wordToChar = new HashMap<>();
         Map<Character, String> chartoWord = new HashMap<>();
 
@@ -26,12 +22,8 @@ public class WordPattern{
             
             chartoWord.put(ch, words);
             wordToChar.put(words, ch);
-
-
         }
         return true;
-
-
     }
 
     public static void main(String[] args){
@@ -47,7 +39,5 @@ public class WordPattern{
 
         boolean result = obj.wordPattern(pattern, s);
         System.out.println("Result : " + result);
-
-
    }
 }
